@@ -4,9 +4,9 @@ server:
 spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    password: ${DB.PASSWORD}
+    password: ${DB_PASSWORD}
     url: jdbc:mysql://localhost:3306/krish
-    username: ${DB.USERNAME}
+    username: ${DB_USERNAME}
     hikari:
       maximum-pool-size: 20
   jpa:
